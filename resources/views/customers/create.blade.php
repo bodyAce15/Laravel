@@ -4,14 +4,14 @@
 
 <div class="container" style="height:80vh;">
     
-    <h2 class="text-light mb-3">{{$company->name}}</h2>
-    <h4 class="text-light mb-3">New Customer</h4>
+    <h2 class="text-light mb-0">{{$company->name}}</h2>
+    <h4 class="text-light mb-0 pb-0">New Customer Form</h4>
 
     <form method="post" action="/customers">
     @csrf
         <input type="hidden" name="companyid" value="{{$company->id}}">
 
-        <ul class="nav nav-tabs mt-5 bg-1" id="myTab" role="tablist">
+        <ul class="nav nav-tabs bg-1" id="myTab" role="tablist">
           <li class="nav-item">
             <a class="nav-link active" id="home-tab" data-toggle="tab" href="#home" role="tab" aria-controls="home" aria-selected="true">Basic Info</a>
           </li>
